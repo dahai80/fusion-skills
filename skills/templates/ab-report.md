@@ -24,6 +24,11 @@
 
 Any FAIL rejects the revision regardless of task gain.
 
+## Injection-format compatibility (G4)
+
+- Envelope checked against executing agent's tool interface: <agent + interface version>
+- Verdict: pass / FAIL — <one line; a FAIL rejects the revision regardless of task gain>
+
 ## Coverage labeling (C3)
 
 | Instruction | follow | not-follow | not-covered |
