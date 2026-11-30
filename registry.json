@@ -344,6 +344,24 @@
       "doc": "skills/rl-tuning/SKILL.md",
       "source_path": "skills/rl-tuning/",
       "version": "1.0.0"
+    },
+    {
+      "id": "cannbot_model_tuning",
+      "name": "cannbot-model-tuning",
+      "kind": "skill",
+      "category": "dev-tools",
+      "source": "fusion-skills",
+      "description": {
+        "zh": "CANN 官方 CANNBot 昇腾 NPU 模型调优技能合集（39 个，原样收录）：推理 profiling、融合算子、图模式、多流、KVCache、并行、量化与排障，以及训练 OOM 与精度诊断",
+        "en": "CANN's official CANNBot skills for Ascend NPU model tuning (39, vendored unmodified): inference profiling, fused ops, graph mode, multi-stream, KVCache, parallelism, quantization and troubleshooting, plus training OOM and precision diagnosis"
+      },
+      "doc": "skills/cannbot-model-tuning/SKILL.md",
+      "source_path": "skills/cannbot-model-tuning/",
+      "version": "1.0.0",
+      "provenance": {
+        "origin": "human-authored",
+        "run": "https://gitcode.com/cann/cannbot-skills@61f1b13"
+      }
     }
   ],
   "schemaVersion": 2
