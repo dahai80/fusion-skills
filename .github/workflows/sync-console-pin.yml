@@ -1,0 +1,39 @@
+name: sync-console-pin
+
+# Keep registry.json's fusion-console pin on the latest stable console release
+# (scripts/sync_console_pin.py). Runs hourly and on demand; commits to main only
+# when the pin moved and the registry validator (with URL checks) passes.
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-console-pin
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Re-pin fusion-console to its latest release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_console_pin.py
+      - name: Validate and commit
+        run: |
+          if git diff --quiet; then
+            echo "pin already current"
+            exit 0
+          fi
+          python3 scripts/validate_registry.py --check-urls
+          tag=$(python3 -c "import json; print(next(e['version'] for e in json.load(open('registry.json'))['entries'] if e['id'] == 'fusion-console'))")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "registry: pin fusion-console $tag"
+          git push
