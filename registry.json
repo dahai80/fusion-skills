@@ -259,49 +259,49 @@
       },
       "doc": "apps/fusion-console.md",
       "releases": "https://github.com/dahai80/fusion-console/releases",
-      "version": "v0.2.45",
+      "version": "v0.2.47",
       "artifacts": [
         {
           "os": "darwin",
           "arch": "amd64",
-          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.45/fusion-console-v0.2.45-darwin-amd64.tar.gz",
-          "sha256": "3ae2919edc161c84262a0e2d487b225edc8fca989a4985595dcd2c29eb813f28",
-          "size": 36193484
+          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.47/fusion-console-v0.2.47-darwin-amd64.tar.gz",
+          "sha256": "92602cb77f2564b97d6e3bbac600ad3166305be474ce89a2659dfc86617bf063",
+          "size": 36197841
         },
         {
           "os": "darwin",
           "arch": "arm64",
-          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.45/fusion-console-v0.2.45-darwin-arm64.tar.gz",
-          "sha256": "2e40d445cee2043fd72796b22800a3973f8b52660721357660a84b52b65f1f6c",
-          "size": 34112825
+          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.47/fusion-console-v0.2.47-darwin-arm64.tar.gz",
+          "sha256": "01760b88483c39c1128460c734368ba2db65c52418c9383b2bed9697725b57d5",
+          "size": 34113892
         },
         {
           "os": "darwin",
           "arch": "universal",
-          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.45/fusion-console-v0.2.45-darwin-universal.dmg",
-          "sha256": "c668c0b63da0fad832bd738cbb0c7a7fe0c06cf568c6121752a5e92912a3bbf2",
-          "size": 76372228
+          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.47/fusion-console-v0.2.47-darwin-universal.dmg",
+          "sha256": "76bdde95654eda05f364cd7790dd7ffb7419895973dce3b37e99619ac3ad85bf",
+          "size": 76755514
         },
         {
           "os": "linux",
           "arch": "amd64",
-          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.45/fusion-console-v0.2.45-linux-amd64.tar.gz",
-          "sha256": "3681403a6536ad3ea31c3f77d0017135216d3a38c27b70b5c51582451a2b20ec",
-          "size": 35195968
+          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.47/fusion-console-v0.2.47-linux-amd64.tar.gz",
+          "sha256": "8f29f64f91b7d1fb5cf73acbfa55d7e4e285116eec019590c6ee47f28d457168",
+          "size": 35202222
         },
         {
           "os": "linux",
           "arch": "arm64",
-          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.45/fusion-console-v0.2.45-linux-arm64.tar.gz",
-          "sha256": "8e2af025c013b216be145961845a99c328e878f700ccbe3ef1ace503f3fd1f5a",
-          "size": 32354902
+          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.47/fusion-console-v0.2.47-linux-arm64.tar.gz",
+          "sha256": "f0e644510a3fd4cef3da4e72d331c3cd1bbf3778ecbf416cfac83cba6801c0a5",
+          "size": 32359547
         },
         {
           "os": "windows",
           "arch": "amd64",
-          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.45/fusion-console-v0.2.45-windows-amd64.zip",
-          "sha256": "50dceef233b7e8915eb6ff8f684158b557b280a9ae1bf93d97a2ca237d5ef1ac",
-          "size": 35290978
+          "url": "https://github.com/dahai80/fusion-console/releases/download/v0.2.47/fusion-console-v0.2.47-windows-amd64.zip",
+          "sha256": "2ad6b6d2741924594a2f3adcefab01e4221bcf4b4d1a77033c59ed5373325546",
+          "size": 35292530
         }
       ]
     },
